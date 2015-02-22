@@ -1,4 +1,4 @@
-This page lists all of the services that are being explored. Some of these services are currently implemented, while the remainder are still unimplemented.
+This page lists all of the services that are being explored. Some of these services are currently accessible via the module, while the remainder are still unimplemented.
 
 ## Currently supported
 
