@@ -1,3 +1,5 @@
+This page lists all of the services that are being explored. Some of these services are currently implemented, while the remainder are still unimplemented.
+
 ## Currently supported
 
 The following services can be accessed programmatically through `MUN`:
