@@ -1,4 +1,4 @@
-# Course Search
+## Course Search
 
 [There exists a public course search.][1]
 
