@@ -2,7 +2,7 @@ This page lists all of the services that are being explored. Some of these servi
 
 ## Currently supported
 
-The following services can be accessed programmatically through `MUN`:
+The following services can be accessed programmatically through `node-mun`:
 
 ### Self Service
 
